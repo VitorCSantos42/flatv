@@ -1,0 +1,74 @@
+:root {
+    --cor-principal: #dc3545;
+    --cor-secudnaria: #151718;
+    --cor-terciaria: #58151c;
+    --cor-fonte: #ffffff;
+    --cor-de-fundo: #000000;
+    --fonte-principal: "MuseoModerno", sans-serif;
+    --fonte-secundaria: "Josefin Sans", sans-serif;
+}
+
+.banner {
+    background-image: url("../imagens/imagem\ de\ fundo.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 390px;
+    height: 280px;
+}
+
+.container__imagem4 {
+    width: 60px;
+    height: 50px;
+    display: block;
+    margin-left: 9.9em;
+   
+}
+
+.banner-titulo {
+    font-family: var(--fonte-principal);
+    color: var(--cor-de-fundo);
+    text-align: center;
+    font-size: 22px;
+    margin-top: 10px;
+    text-align: center;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin: 0 2em;
+}
+
+.banner-texto {
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-de-fundo);
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 10px;
+    padding: 0 2em;
+
+}
+
+.banner-pesquisa {
+    color: var(--cor-fonte);
+    font-family: var(--fonte-secundaria);
+    text-transform: uppercase;
+    background-color: var(--cor-de-fundo);
+    display: block;
+    margin: 20px;
+    padding: 12px;
+    width: 90%;
+    border: 2px solid var(--cor-principal);
+    border-radius: 20px;
+}
+
+.banner-pesquisa::placeholder {
+    font-family: var(--fonte-secundaria);
+    color: var(--cor-fonte);
+    text-transform: uppercase;
+    font-weight: 300;
+    text-align: center;
+    background: url("../imagens/Lupa.svg");
+    background-repeat: no-repeat;
+    background-position: 4.5em;
+}

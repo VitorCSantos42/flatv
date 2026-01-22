@@ -1,0 +1,95 @@
+:root {
+    --cor-principal: #dc3545;
+    --cor-secudnaria: #212529;
+    --cor-terciaria: #58151c;
+    --cor-fonte: #ffffff;
+    --cor-de-fundo: #000000;
+    --fonte-principal: "MuseoModerno", sans-serif;
+    --fonte-secundaria: "Josefin Sans", sans-serif;
+}
+
+.body {
+    margin: 0;
+    padding: 0;
+    height: auto;
+}
+
+.cabecalho {
+    background-color: var(--cor-de-fundo);
+    padding: 1em 1em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+}
+
+.cabecalho__menu {
+    width: 24px;
+    height: 24px;
+    background-image: url("../imagens/Menu\ Aberto.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+}
+
+.container__imagem {
+    width: 40px;
+    padding: 0.5em;
+}
+
+.container__imagem2 {
+    width: 40px;
+    padding: 0 6em;
+}
+
+.lista-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+}
+
+.container__botao:checked ~ .lista-menu {
+    display: block;
+}
+
+.lista-menu {
+    background-color: var(--cor-de-fundo);
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 50vw;
+}
+
+.container__imagem3 {
+    width: 40px;
+    padding: 0.5em;
+}
+
+.lista-menu-titulo ,.lista-menu-item {
+    color: var(--cor-fonte);
+    display: flex;
+    align-items: center;
+    margin: 1.5em 1em;
+    padding: 1em 0.1em;
+    font-family: var(--fonte-secundaria);
+    font-size: 12px;
+    margin-right: 3em;
+}
+
+.lista-menu-link {
+    text-decoration: none;
+    padding: 0 0.5em;
+    text-align: center;
+    font-size: 1.2em;
+    align-items: center;
+    color: var(--cor-principal);
+    font-family: var(--fonte-secundaria);
+}
+
+.container__botao {
+    display: none;
+}

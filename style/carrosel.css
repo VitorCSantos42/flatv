@@ -1,0 +1,30 @@
+:root {
+    --cor-principal: #dc3545;
+    --cor-secudnaria: #151718;
+    --cor-terciaria: #58151c;
+    --cor-fonte: #ffffff;
+    --cor-de-fundo: #000000;
+    --fonte-principal: "MuseoModerno", sans-serif;
+    --fonte-secundaria: "Josefin Sans", sans-serif;
+}
+
+
+.carrosel {
+    background-color: var(--cor-de-fundo);
+    height: 500px;
+    padding: 2em 2em;
+}
+
+.carrosel-titulo {
+    font-family: var(--fonte-principal);
+    font-size: 36px;
+    color: var(--cor-fonte);
+    text-align: center;
+}
+
+.container__imagem5 {
+    width: 40px;
+    padding: 1em;
+    margin-left: 7em;
+    
+}

@@ -1,0 +1,80 @@
+:root {
+    --cor-principal: #dc3545;
+    --cor-secudnaria: #151718;
+    --cor-terciaria: #58151c;
+    --cor-fonte: #ffffff;
+    --cor-rasa: #424344;
+    --cor-de-fundo: #000000;
+    --fonte-principal: "MuseoModerno", sans-serif;
+    --fonte-secundaria: "Josefin Sans", sans-serif;
+}
+.contato {
+   background-image: url("../imagens/imagem\ de\ fundo.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 390px;
+    height: 380px;
+}
+
+.contato-conteudo {
+    padding: 2em 2em;
+}
+
+.container__imagem7 {
+    width: 100px;
+    display: block;
+    height: 120px;
+    border-radius: 25px;
+    align-items: center;
+    
+}
+
+.container__imagem8 {
+    width: 100px;
+    background-color: var(--cor-fonte);
+    display: block;
+    height: 120px;
+    border-radius: 25px;
+    align-items: center;
+  
+}
+
+.container__imagem9 {
+    width: 100px;
+    background-color: var(--cor-principal);
+    display: block;
+    height: 120px;
+    border-radius: 25px;
+    align-items: center;
+    
+
+}
+
+.container__imagem10 {
+    width: 100px;
+    display: block;
+    height: 120px;
+    border-radius: 25px;
+    background-color: var(--cor-terciaria);
+    
+}
+
+.swiper {
+    padding: 5em 1em;
+}
+
+
+.contato-titulo {
+    font-family: var(--fonte-principal);
+    color: var(--cor-de-fundo);
+    text-align: center;
+    font-size: 30px;
+    text-align: center;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.swiper-button-prev, .swiper-button-next {
+    display: none;
+}

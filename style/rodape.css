@@ -1,0 +1,41 @@
+:root {
+    --cor-principal: #dc3545;
+    --cor-secudnaria: #151718;
+    --cor-terciaria: #58151c;
+    --cor-fonte: #ffffff;
+    --cor-rasa: #424344;
+    --cor-de-fundo: #000000;
+    --fonte-principal: "MuseoModerno", sans-serif;
+    --fonte-secundaria: "Josefin Sans", sans-serif;
+}
+
+.rodape {
+    background-color: var(--cor-de-fundo);
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rodape-lista {
+    text-align: center;
+    margin-top: 1em;
+}
+
+.paragrafo-lista {
+    margin-top: 1em;
+}
+
+.paragrafo-link {
+    font-family: var(--fonte-secundaria);
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--cor-fonte);
+    text-align: center;
+    text-decoration: none;
+}
+
+.container__imagem11 {
+    width: 40px;
+    padding: 0 6em;
+}

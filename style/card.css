@@ -1,0 +1,88 @@
+:root {
+    --cor-principal: #dc3545;
+    --cor-secudnaria: #151718;
+    --cor-terciaria: #58151c;
+    --cor-fonte: #ffffff;
+    --cor-rasa: #424344;
+    --cor-de-fundo: #000000;
+    --fonte-principal: "MuseoModerno", sans-serif;
+    --fonte-secundaria: "Josefin Sans", sans-serif;
+}
+
+.card {
+    background-color: var(--cor-de-fundo);
+    height: 400px;
+}
+
+.card-container {
+    background-color: var(--cor-secudnaria);
+    padding: 1em;
+    align-items: center;
+}
+
+.card-imagem {
+    width: 300px;
+    height: 350px;
+    border-radius: 15px;
+    margin-top: 2em;
+    margin-left: 0.6em;
+    box-shadow: 0 10px 20px 0 rgba(226, 20, 20, 0.2);
+}
+
+.card-lista {
+    display: flex;
+    justify-content: space-between;  
+    padding: 2em 3em;
+}
+
+.card-titulo {
+    font-family: var(--fonte-principal);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--cor-fonte);
+    text-align: center;
+    margin-top: 1em;
+}
+
+.card-paragrafo {
+    font-family: var(--fonte-secundaria);
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--cor-fonte);
+    text-align: center;
+    margin-top: 0.5em;
+}
+
+.container__imagem6 {
+    width: 60px;
+    display: block;
+}
+
+.card-footer {
+    background-color: var(--cor-rasa);
+    border-radius: 20px;
+    width: 80%;
+    height: 4.5em;
+    margin: 0 2em;
+    margin-top: 2em;
+}
+
+.card-footer-texto {
+    font-family: var(--fonte-secundaria);
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--cor-fonte);
+    text-align: center;
+    padding: 1em 0;
+}
+
+.card-footer-link {
+    text-decoration: none;
+    color: var(--cor-fonte);
+    font-weight: 700;
+    font-family: var(--fonte-secundaria);
+    background-color: var(--cor-principal);
+    padding: 0.5em 1em;
+    border-radius: 15px;
+    margin-left: 4.5em;
+}
